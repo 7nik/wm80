@@ -1,0 +1,3 @@
+# Deltaco Gaming WM80: let the logged-in user access the config interface
+KERNEL=="hidraw*", ATTRS{idVendor}=="248a", ATTRS{idProduct}=="5b2e", TAG+="uaccess"
+KERNEL=="hidraw*", ATTRS{idVendor}=="248a", ATTRS{idProduct}=="5b2f", TAG+="uaccess"
